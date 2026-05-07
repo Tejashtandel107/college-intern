@@ -1,0 +1,58 @@
+{
+  "kind": "collectionType",
+  "collectionName": "internship_reviews",
+  "info": {
+    "singularName": "internship-review",
+    "pluralName": "internship-reviews",
+    "displayName": "Internship Review"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "fullName": {
+      "type": "string",
+      "required": true
+    },
+    "collegeName": {
+      "type": "string",
+      "required": true
+    },
+    "companyName": {
+      "type": "string",
+      "required": true
+    },
+    "companyLocation": {
+      "type": "string",
+      "required": true
+    },
+    "techStack": {
+      "type": "json",
+      "required": true
+    },
+    "additionalSkills": {
+      "type": "json",
+      "required": true
+    },
+    "compensationType": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "Paid",
+        "Unpaid",
+        "Student Paid"
+      ]
+    },
+    "Duration": {
+      "type": "string",
+      "required": true
+    },
+    "linkdeinUrl": {
+      "type": "string"
+    },
+    "companyReview": {
+      "type": "string"
+    }
+  }
+}
